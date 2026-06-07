@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">AndroidDocumentFilter</string>
+    <string name="select_image">Chọn ảnh sách</string>
+    <string name="remove_shadow">Khử bóng</string>
+    <string name="save_result">Lưu kết quả</string>
+</resources>
